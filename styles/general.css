@@ -1,0 +1,24 @@
+@import url("fonts.css");
+@import url('https://cdn-uicons.flaticon.com/3.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css');
+@import url('https://cdn-uicons.flaticon.com/3.0.0/uicons-brands/css/uicons-brands.css');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    --color-text: #000;
+    --color-primary: #f8f7de;
+    --color-secondary: #c75643;
+    --color-placeholder: #4d4d4d;
+    --color-buttons: #d08752;
+    --color-hover: #8b3c2f;
+
+    font-family: 'Baloo 2';
+
+    background-color: var(--color-primary);
+    min-height: 100dvh;
+    min-width: 100dvw;
+}

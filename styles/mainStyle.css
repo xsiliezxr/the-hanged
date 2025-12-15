@@ -1,0 +1,168 @@
+/* ------------------------------------ START SECTION ------------------------------------*/
+@import url("general.css");
+
+body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    justify-items: center;
+    align-items: center;
+    max-height: 100dvh;
+    max-width: 100dvw;
+    overflow: hidden;
+}
+
+.start {
+    display: flex;
+    flex-direction: column;
+    justify-content: stretch;
+    align-items: stretch;
+    padding: 1rem;
+    gap: 3rem;
+}
+
+@media screen and (max-width:1080px) {
+    .start {
+        gap: 0;
+        padding: 0;
+    }
+
+    .start__title h1 {
+        font-size: 1rem;
+    }
+
+    .start__title h2 {
+        font-size: 1rem;
+    }
+
+    .start__form input[type="text"] {
+        font-size: 1rem;
+    }
+
+    .start__form input[type="submit"] {
+        font-size: 1rem;
+    }
+
+    .start__options button,
+    .start__options a {
+        font-size: 1rem;
+    }
+
+    .start__options button i,
+    .start__options a i {
+        font-size: 5rem;
+    }
+
+    .start__options button,
+    .start__options a {
+        font-size: 1rem;
+    }
+}
+
+.start__title {
+    display: flex;
+    flex-direction: column;
+    justify-content: stretch;
+    align-items: stretch;
+    text-align: center;
+}
+
+.start__title h1 {
+    font-size: 8rem;
+    display: block;
+    line-height: 1;
+    color: var(--color-text);
+}
+
+.start__title h2 {
+    font-size: 3rem;
+    line-height: 1;
+    color: var(--color-text);
+}
+
+.start__form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    gap: 1rem;
+}
+
+.start__form input[type="text"] {
+    border: 1px solid var(--color-secondary);
+    font-family: 'Baloo 2';
+    font-size: 2rem;
+    padding: 1rem;
+    border-radius: 30px;
+    outline: none;
+}
+
+
+
+.start__form input[type="text"]::placeholder {
+    color: var(--color-placeholder);
+}
+
+.start__form input[type="text"]:focus {
+    outline: 2px solid var(--color-secondary);
+}
+
+.start__form input[type="submit"] {
+    background-color: var(--color-secondary);
+    color: #fff;
+    padding: 1rem;
+    border-radius: 30px;
+    font-size: 2rem;
+    border: none;
+    cursor: pointer;
+    border: 4px solid transparent;
+
+    &:hover {
+        background-color: var(--color-hover);
+    }
+}
+
+.draw {
+    display: flex;
+    width: auto;
+    height: 100%;
+}
+
+.draw canvas {
+    width: 100%;
+    height: 100%;
+}
+
+.start__options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.start__options button,
+.start__options a {
+    border: none;
+    border-radius: 30px;
+    background-color: transparent;
+    text-decoration: none;
+}
+
+
+.start__options button i,
+.start__options a i {
+    color: #000;
+    font-size: 10rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    aspect-ratio: 1/1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+
+    &:hover {
+        color: var(--color-hover);
+    }
+}
+
+/* ------------------------------------ START FINAL SECTION ------------------------------------*/

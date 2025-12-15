@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script defer src="../scripts/models/User.js"></script>
+    <script defer src="../scripts/models/Gallows.js"></script>
+    <script defer src="../scripts/models/Rope.js"></script>
+    <script defer src="../scripts/models/Human.js"></script>
+    <script defer src="../scripts/models/Handmand.js"></script>
+    <script defer src="../scripts/main.js"></script>
+
+    <link rel="stylesheet" href="../styles/mainStyle.css">
+</head>
+
+<body>
+
+    <section class="start">
+        <div class="start__title">
+            <h1>El ahorcado</h1>
+            <h2>¿Aceptas el reto?</h2>
+        </div>
+
+        <form class="start__form" onsubmit="redirect(event)">
+            <input type="text" id="nickname" required placeholder="Apodo" title="Por favor ingresa tu apodo">
+            <input type="submit" value="Comenzar">
+        </form>
+
+        <div class="start__options">
+
+            <button title="Activar sonido" onclick="toggleSound()" style="grid-area: sound">
+                <i id="btnSoundBackground" class="fi fi-sr-volume-mute"></i>
+            </button>
+
+            <a href="https://github.com/xsiliezxr/the-hanged.git" target="_blank" title="ir al repositorio"
+                style="grid-area: lang">
+                <i class="fi fi-brands-github"></i>
+            </a>
+
+        </div>
+    </section>
+
+    <section class="draw">
+        <canvas id="canvas"></canvas>
+    </section>
+
+</body>
+
+</html>

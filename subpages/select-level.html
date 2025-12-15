@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Ahorcado - Selecciona Nivel</title>
+    <link rel="stylesheet" href="../styles/selectLevell.css">
+    <script defer src="../scripts/models/User.js"></script>
+    <script defer src="../scripts/selectLevel.js"></script>
+</head>
+
+<body>
+
+    <header class="title">
+        <h1>El Ahorcado</h1>
+    </header>
+
+    <main>
+        <div class="subtitle">
+            <h2>Selecciona un nivel</h2>
+        </div>
+
+        <div class="buttons">
+            <button class="buttons__btn" onclick="redirectToLevel(1)">
+                <div class="buttons__img">
+                    <img src="../img/easy-emoji.png" alt="Nivel Fácil">
+                </div>
+                <span>Fácil</span>
+            </button>
+
+            <button class="buttons__btn" onclick="redirectToLevel(2)">
+                <div class="buttons__img">
+                    <img src="../img/medium-emoji.png" alt="Nivel Medio">
+                </div>
+                <span>Medio</span>
+            </button>
+
+            <button class="buttons__btn" onclick="redirectToLevel(3)">
+                <div class="buttons__img">
+                    <img src="../img/hard-emoji.png" alt="Nivel Difícil">
+                </div>
+                <span>Dificil</span>
+            </button>
+        </div>
+    </main>
+
+</body>
+
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script defer src="../scripts/models/User.js"></script>
+    <script defer src="../scripts/models/Gallows.js"></script>
+    <script defer src="../scripts/models/Rope.js"></script>
+    <script defer src="../scripts/models/Human.js"></script>
+    <script defer src="../scripts/models/Handmand.js"></script>
+    <script defer src="../scripts/game.js"></script>
+
+    <link rel="stylesheet" href="../styles/game.css">
+</head>
+
+<body>
+    <section class="menu">
+        <div class="menu__info-container">
+            <div class="menu__info">
+                <h1>El Ahorcado</h1>
+            </div>
+            <div class="menu__info">
+                <h2>Nivel</h2>
+                <span id="levelSpan">Fácil</span>
+            </div>
+            <div class="menu__info" id="usedLetters">
+                <h2>Letras ya utilizadas</h2>
+            </div>
+            <div class="menu__info">
+                <h2>Vidas restantes</h2>
+                <ul>
+                    <i class="menu__heart fi fi-sr-heart"></i>
+                    <i class="menu__heart fi fi-sr-heart"></i>
+                    <i class="menu__heart fi fi-sr-heart"></i>
+                    <i class="menu__heart fi fi-sr-heart"></i>
+                    <i class="menu__heart fi fi-sr-heart"></i>
+                    <i class="menu__heart fi fi-sr-heart"></i>
+                    <i class="menu__heart fi fi-sr-heart"></i>
+                </ul>
+            </div>
+        </div>
+
+        <div id="timeContainer" class="menu__info">
+            <h2>Tiempo restante</h2>
+            <div class="menu__time">
+                <div>
+                    <img src="../img/clock.png" alt="Reloj">
+                </div>
+                <span id="remaingTime">2:00</span>
+            </div>
+        </div>
+
+        <div class="menu__info-container">
+            <div class="menu__info">
+                <h2>¿Te la sabes?</h2>
+                <input type="text" id="inputWord" placeholder="Escribe la palabra">
+                <button onclick="tryWord()">Arriesgar</button>
+            </div>
+        </div>
+
+        <div class="menu__info-container">
+            <div class="menu__img-container">
+                <img src="../img/user.png" alt="Imagen de perro">
+            </div>
+
+            <div class="menu__info-stats">
+                <h2 id="nickname">Usuario</h2>
+            </div>
+
+            <ul class="menu__info-stats">
+                <li class="menu__info-stat">
+                    <h3>Victorias:</h3>
+                    <span id="wins">0</span>
+                </li>
+                <li class="menu__info-stat">
+                    <h3>Derrotas:</h3>
+                    <span id="defeats">0</span>
+                </li>
+                <li class="menu__info-stat">
+                    <h3>tasa de victorias:</h3>
+                    <span id="winrate">0%</span>
+                </li>
+            </ul>
+        </div>
+        <div class="menu__buttons">
+            <button onclick="redirect('../subpages/main.html')">Menu de inicio</button>
+            <button onclick="redirect('../subpages/select-level.html')">Cambiar de nivel</button>
+        </div>
+    </section>
+
+    <section id="canvasContainer" class="canvas">
+        <canvas id="canvas"></canvas>
+    </section>
+
+    <section class="words">
+        <div id="wordContainer" class="words__word-container"></div>
+    </section>
+
+    <section class="buttons">
+        <div id="buttons" class="buttons__letters">
+            <!-- Son generados con js -->
+        </div>
+    </section>
+
+    <div class="game-over" id="gameOver">
+
+        <div class="game-over__container">
+            <h1 class="game-over__title" id="gameOverTitle">¡Has perdido!</h1>
+            <div class="game-over__img">
+                <img id="gameOverImg">
+            </div>
+            <h2 class="game-over__word">La palabra era: <span id="wordReveal"></span></p>
+                <button onclick="redirect('../subpages/game.html')" class="game-over__btn" id="restartBtn">Volver a jugar</button>
+                <button onclick="redirect('../subpages/select-level.html')" class="game-over__btn" id="restartBtn">Cambiar de nivel</button>
+        </div>
+
+    </div>
+</body>
+
+</html>

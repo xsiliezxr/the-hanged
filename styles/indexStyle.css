@@ -1,0 +1,16 @@
+@import url("general.css");
+/* ------------------------------------ GENERAL SECTION ------------------------------------*/
+.section{
+    width: 100dvw;
+    height: 100dvh;
+    display: block;
+}
+
+.section iframe{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+
+/* ------------------------------------ GENERAL FINAL SECTION ------------------------------------*/
